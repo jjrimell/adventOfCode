@@ -19,7 +19,7 @@ public class Grid {
         for (int i=0;i<source.length;i++) {
             String line = source[i];
             for (int j=0;j<line.length();j++) {
-                setChar(i,j,line.charAt(j));
+                setChar(j,i,line.charAt(j));
             }
         }
     }

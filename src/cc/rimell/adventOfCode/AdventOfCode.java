@@ -1,7 +1,8 @@
 package cc.rimell.adventOfCode;
 
-import cc.rimell.adventOfCode.Y2026.D01.One;
-import cc.rimell.adventOfCode.Y2026.D02.Two;
+//import cc.rimell.adventOfCode.Y2026.D01.One;
+//import cc.rimell.adventOfCode.Y2026.D02.Two;
+import cc.rimell.adventOfCode.Y2026.D03.Three;
 
 public class AdventOfCode {
     
@@ -9,7 +10,7 @@ public class AdventOfCode {
   public static void main(String[] args) {
     AdventOfCode aoc = new AdventOfCode();  
 
-    Two two = new Two();
+    Three two = new Three();
 
   }
 
